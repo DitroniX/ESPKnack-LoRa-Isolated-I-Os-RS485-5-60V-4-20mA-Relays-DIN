@@ -245,7 +245,7 @@ Any queries or requirements, please [contact me.](https://ditronix.net/contact/)
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
