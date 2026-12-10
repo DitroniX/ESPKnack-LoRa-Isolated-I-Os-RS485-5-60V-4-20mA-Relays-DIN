@@ -235,14 +235,9 @@ Timeline Guide
 
 ## Post Campaign Availability
 
+Buy ESPKnack boards and complete kits directly from DitroniX. The complete kit includes a GR35 DIN enclosure and display panel. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
-
-
-The **ESPKnack** and its accessories, will be available on my webstore and also on eBay.
-
-DitroniX [Webstore](https://ditronix.net/)
-
-DitroniX [eBay](https://www.ebay.co.uk/usr/ditronixuk)
 
 Any queries or requirements, please [contact me.](https://ditronix.net/contact/)
 
