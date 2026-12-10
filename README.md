@@ -241,39 +241,27 @@ Buy ESPKnack boards and complete kits directly from DitroniX. The complete kit i
 
 Any queries or requirements, please [contact me.](https://ditronix.net/contact/)
 
-## **Further Information**
+## Further information
 
-Additional information, and other technical details on this project, may be found in the related repository pages.
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions) for questions and feedback |
+| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/issues) for bug reports and fixes |
+| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Project wiki](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
-**Repository Folders**
+[Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
- - **Code** *(Code examples for Arduino  IDE, PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
+**Dave Williams · Maidstone, UK**
 
-**Repository Tabs**
+Electronics engineer, software developer, R&D support, RF engineering, product certification and testing, and STEM ambassador.
 
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
+Tags: 2.4GHz, 24V DC Output, 4-28mA Current Loop, 5-60V DC Input, 868MHz, ADC, Agriculture, Bluetooth, DIN Enclosure, Display, DS3231SN, Educational, EEPROM, ESP32-C6, ESPKnack, Expansion Interface, Farming, Galvanic Isolated Inputs, Galvanic Isolated Outputs, I2C Interface, Industrial, IPEM Plus, JST 12W 1mm, JST 6W 1mm, JST SH, LoRa, MicroSD, OLED, Opto Isolator, RadioLib, Relays, RGB WS2812, RS485, RTC, Solar Farm, SPI Interface, STEM, SX1262, Tactile Button, Thread, Type C, User Panel, Wi-Fi, WS2811, WS2812, Zigbee
 
 ## STEM
 
 **Supporting [STEM Learning](https://www.stem.org.uk/)**
 
-Tags: 2.4GHz, 24V DC Output, 4-28mA Current Loop, 5-60V DC Input, 868MHz, ADC, Agriculture, Bluetooth, DIN Enclosure, Display, DS3231SN, Educational, EEPROM, ESP32-C6, ESPKnack, Expansion Interface, Farming, Galvanic Isolated Inputs, Galvanic Isolated Outputs, I2C Interface, Industrial, IPEM Plus, JST 12W 1mm, JST 6W 1mm, JST SH, LoRa, MicroSD, OLED, Opto Isolator, RadioLib, Relays, RGB WS2812, RS485, RTC, Solar Farm, SPI Interface, STEM, SX1262, Tactile Button, Thread, Type C, User Panel, Wi-Fi, WS2811, WS2812, Zigbee
+Life is one long exciting learning curve, help others by setting the seed to knowledge.
+
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
