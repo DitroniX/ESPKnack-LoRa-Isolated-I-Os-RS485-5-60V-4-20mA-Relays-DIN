@@ -1,0 +1,26 @@
+# ESPKnack FreeRTOS LoRaWAN uplink example
+
+This Arduino sketch shows how an ESPKnack can send an event to The Things Network (TTN) through its SX1262 radio. Three event sources share one radio task: the user button, incoming RS-485 activity, and a ten-minute software timer. Use it as a starting point for event-driven telemetry.
+
+## Run the example
+
+1. Open [the sketch](FreeRTOS_Example_SX1262_TTN_Send_Message_DX.ino) in Arduino IDE with ESP32-C6 board support and install RadioLib.
+2. Fit an antenna for your hardware and region. The sketch ships configured for EU868 with ADR disabled and DR3 selected. Match the band and data rate to your device, gateway coverage, and TTN frequency plan before transmitting.
+3. Register an OTAA end device in TTN. Set the sketch’s identifiers and keys to match that device in a private local copy. Keep keys out of commits and shared logs.
+4. Upload and open the serial monitor at 115200 baud. Press the user button to trigger a send and check the device’s live data in TTN for an uplink on FPort 1.
+
+## Function guide
+
+| Function | What it does |
+| --- | --- |
+| `setup()` | Configures serial logging, the status LED, SPI, the SX1262 and OTAA parameters. Starts the binary semaphore, ten-minute timer and three tasks. If the radio fails to initialize, the LED flashes and setup stops. |
+| `heartbeatCallback()` | Signals the radio task on each timer tick. |
+| `buttonTask()` | Polls and debounces the active-low button, flashes the LED and signals the radio task. |
+| `rs485Task()` | Listens on UART1 at 9600 baud, 8N1. Drains received bytes and treats activity as a trigger. |
+| `loraTask()` | Waits for a trigger, joins via OTAA when needed, formats the configured latitude, longitude and altitude, and attempts an unconfirmed uplink on FPort 1. |
+| `getRadioLibError()` | Maps selected RadioLib result codes to readable serial messages. |
+| `loop()` | Yields while the FreeRTOS tasks handle events. |
+
+The payload contains fixed example coordinates. The sketch neither reads a GNSS receiver nor forwards the RS-485 data. A binary semaphore can combine events that arrive before the radio task consumes them. An unconfirmed send result is local feedback. Check TTN to confirm gateway and network delivery.
+
+[All code examples](../../README.md) · [ESPKnack documentation](https://ditronix.github.io/projects/espknack/) · [LoRa setup and examples](https://ditronix.github.io/projects/espknack/LoRa-Testing-and-Code-Examples.html)

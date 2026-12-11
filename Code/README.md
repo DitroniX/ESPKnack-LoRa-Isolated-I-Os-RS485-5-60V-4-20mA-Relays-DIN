@@ -1,63 +1,70 @@
-** ESPKnack, LoRa, Isolated I/Os, RS485, 5-60V, 4-24mA, Relays, DIN SDK **
+# ESPKnack SDK code examples
 
-  Further information, details and examples can be found on our website and also GitHub wiki pages:
-  * github.com/DitroniX
-  * github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN
-  * github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki
-  * hackster.io/DitroniX/espknack-lora-isolated-i-os-rs485-5-60v-4-20ma-relays-sdk-b70677
+Start with board bring-up, then pick the smallest example for the interface you want to test. Check your board revision and disconnect external loads before running output tests. EEPROM and SD write tests modify stored data.
 
-------------
+| SDK example | What it provides |
+| --- | --- |
+| [PlatformIO initial bring-up](PlatformIO/ESPKnack_Initial_BringUp/) | A complete PlatformIO project for board checks, EEPROM, expander outputs, PWM, LEDs and RS-485 transmission. |
+| [FreeRTOS SX1262 TTN uplink](FreeRTOS/FreeRTOS_Example_SX1262_TTN_Send_Message_DX/) | Event-driven LoRaWAN telemetry using a button, RS-485 activity and a heartbeat timer. |
 
-This folder contains Example Source Code.
+## Arduino sketches
 
-  The purpose of the test code is to cycle through the various main functions of the board, as shown below, as part of board bring up testing.
+Open a sketch from its own folder in Arduino IDE. Select an ESP32-C6 board and install the libraries listed in the sketch includes. Check each sketch’s serial baud rate and hardware requirements before uploading.
 
-  PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
+### Initial checks
 
-  Remember!  If ESP32-C6 based:
-  - Set the BOARD to ESP32-C6 DEV MODULE (or similar).
-  - You may set the BAUD rate to 921600 to speed up flashing.
-  - The SDK does NOT need external power to flash and will take Power from the USB 5V.
-  
-  This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
-  It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+| Example | What to test |
+| --- | --- |
+| [ESPKnack Initial BringUp](Arduino/ESPKnack_Initial_BringUp/) | Exercise the main board from Arduino IDE. |
+| [GetMAC Serial Test](Arduino/GetMAC_Serial_Test/) | Print the Wi-Fi MAC address and chip ID. |
+| [I2C Port Scanner Test](Arduino/I2C_Port_Scanner_Test/) | List addresses that respond on the I²C bus. |
+| [SPI Info](Arduino/SPI_Info/) | Report the SPI configuration. |
+| [SPI Port Toggle Pins](Arduino/SPI_Port_Toggle_Pins/) | Exercise SPI pin outputs. |
+| [User Button Test](Arduino/User_Button_Test/) | Check user-button input. |
+| [RED LED Test](Arduino/RED_LED_Test/) | Exercise the red LED. |
+| [RGB LED Test](Arduino/RGB_LED_Test/) | Cycle the addressable RGB LED. |
 
-## **Further Information**
+### Inputs, outputs and I²C peripherals
 
-Additional information, and other technical details on this project, may be found in the related repository pages.
+| Example | What to test |
+| --- | --- |
+| [ADS1115 ADC Test](Arduino/ADS1115_ADC_Test/) | Read the external ADC. |
+| [DS3231 Test](Arduino/DS3231_Test/) | Exercise the real-time clock. |
+| [TMP102 Test](Arduino/TMP102_Test/) | Read the temperature sensor. |
+| [EEPROM ReadOnly Test](Arduino/EEPROM_ReadOnly_Test/) | Read the EEPROM. |
+| [EEPROM WriteRead Test](Arduino/EEPROM_WriteRead_Test/) | Write and read test data in EEPROM. |
+| [GP2 Mixed Mode GPIO Test](Arduino/GP2_Mixed_Mode_GPIO_Test/) | Exercise the mixed-mode GP2 pin. |
+| [GPIO P5 Test](Arduino/GPIO_P5_Test/) | Exercise GPIO P5. |
+| [OPTO Out Test](Arduino/OPTO_Out_Test/) | Exercise the opto output. |
+| [PWM Test](Arduino/PWM_Test/) | Exercise the pulse-width modulation output. |
+| [Relay 1 Test](Arduino/Relay_1_Test/) | Exercise relay 1. |
+| [Relay 2 Test](Arduino/Relay_2_Test/) | Exercise relay 2. |
+| [TCA6408A Inputs Test](Arduino/TCA6408A_Inputs_Test/) | Read GPIO expander inputs. |
+| [TCA6408A Cycle Outputs](Arduino/TCA6408A_Cycle_Outputs/) | Cycle GPIO expander outputs. |
+| [TCA6408A Test](Arduino/TCA6408A_Test/) | Exercise the GPIO expander. |
 
-**Repository Folders**
+### Radio and serial
 
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
+| Example | What to test |
+| --- | --- |
+| [WiFi Scan Test](Arduino/WiFi_Scan_Test/) | List nearby Wi-Fi networks. |
+| [WiFi Advanced Scan Test](Arduino/WiFi_Advanced_Scan_Test/) | Run the detailed Wi-Fi scan. |
+| [LoRa Module Carrier Test](Arduino/LoRa_Module_Carrier_Test/) | Generate a carrier for RF bench testing. |
+| [LoRa Module TX Packet Test](Arduino/LoRa_Module_TX_Packet_Test/) | Send a LoRa test packet. |
+| [LoRa Point to Point Test](Arduino/LoRa_Point_to_Point_Test/) | Exercise a direct LoRa link. |
+| [RS-485 EN Toggle Test](Arduino/RS-485_EN_Toggle_Test/) | Toggle the transceiver direction pin. |
+| [RS 485 Comms RX Test](Arduino/RS_485_Comms_RX_Test/) | Exercise RS-485 reception. |
+| [RS 485 Comms TX Test](Arduino/RS_485_Comms_TX_Test/) | Exercise RS-485 transmission. |
 
-**Repository Tabs**
+### Display and storage
 
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
+| Example | What to test |
+| --- | --- |
+| [OLED Test](Arduino/OLED_Test/) | Exercise an OLED display. |
+| [Panel Test](Arduino/Panel_Test/) | Exercise the optional display panel. |
+| [MicroSD Test](Arduino/MicroSD_Test/) | Exercise the microSD interface with the supplied example file. |
+| [SD ReadWrite Test](Arduino/SD_ReadWrite_Test/) | Exercise SD card file operations. |
 
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
+[Input states reference](Arduino/Input%20States.txt) · [Project documentation](https://ditronix.github.io/projects/espknack/) · [Brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Repository license](../LICENSE)
 
 **Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
