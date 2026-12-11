@@ -6,42 +6,59 @@ Arduino sketches for this repository.
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ADS1115 ADC Test](ADS1115_ADC_Test/) | Arduino sketches. |
-| [DS3231 Test](DS3231_Test/) | Arduino sketches. |
-| [EEPROM ReadOnly Test](EEPROM_ReadOnly_Test/) | Arduino sketches. |
-| [EEPROM WriteRead Test](EEPROM_WriteRead_Test/) | Arduino sketches. |
-| [ESPKnack Initial BringUp](ESPKnack_Initial_BringUp/) | Arduino sketches. |
-| [GetMAC Serial Test](GetMAC_Serial_Test/) | Arduino sketches. |
-| [GP2 Mixed Mode GPIO Test](GP2_Mixed_Mode_GPIO_Test/) | Arduino sketches. |
-| [GPIO P5 Test](GPIO_P5_Test/) | Arduino sketches. |
-| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
-| [LoRa Module Carrier Test](LoRa_Module_Carrier_Test/) | Arduino sketches. |
-| [LoRa Module TX Packet Test](LoRa_Module_TX_Packet_Test/) | Arduino sketches. |
-| [LoRa Point to Point Test](LoRa_Point_to_Point_Test/) | Arduino sketches. |
-| [MicroSD Test](MicroSD_Test/) | Arduino sketches. |
-| [OLED Test](OLED_Test/) | Arduino sketches. |
-| [OPTO Out Test](OPTO_Out_Test/) | Arduino sketches. |
-| [Panel Test](Panel_Test/) | Arduino sketches. |
-| [PWM Test](PWM_Test/) | Arduino sketches. |
-| [RED LED Test](RED_LED_Test/) | Arduino sketches. |
-| [Relay 1 Test](Relay_1_Test/) | Arduino sketches. |
-| [Relay 2 Test](Relay_2_Test/) | Arduino sketches. |
-| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
-| [RS-485 EN Toggle Test](RS-485_EN_Toggle_Test/) | Arduino sketches. |
-| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Arduino sketches. |
-| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Arduino sketches. |
-| [SD ReadWrite Test](SD_ReadWrite_Test/) | Arduino sketches. |
-| [SPI Info](SPI_Info/) | Arduino sketches. |
-| [SPI Port Toggle Pins](SPI_Port_Toggle_Pins/) | Arduino sketches. |
-| [TCA6408A Cycle Outputs](TCA6408A_Cycle_Outputs/) | Arduino sketches. |
-| [TCA6408A Inputs Test](TCA6408A_Inputs_Test/) | Arduino sketches. |
-| [TCA6408A Test](TCA6408A_Test/) | Arduino sketches. |
-| [TMP102 Test](TMP102_Test/) | Arduino sketches. |
-| [User Button Test](User_Button_Test/) | Arduino sketches. |
-| [WiFi Advanced Scan Test](WiFi_Advanced_Scan_Test/) | Arduino sketches. |
-| [WiFi Scan Test](WiFi_Scan_Test/) | Arduino sketches. |
+| [ESPKnack Initial BringUp](ESPKnack_Initial_BringUp/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+| [GetMAC Serial Test](GetMAC_Serial_Test/) | Print the Wi-Fi MAC address and ESP chip identifier on the serial console. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [ADS1115 ADC Test](ADS1115_ADC_Test/) | Read and report measurements from the external ADS1115 ADC. |
+| [DS3231 Test](DS3231_Test/) | Exercise the DS3231 real-time clock. |
+| [EEPROM ReadOnly Test](EEPROM_ReadOnly_Test/) | Read stored EEPROM data and write to address 10 for timing, despite the ReadOnly name. |
+| [EEPROM WriteRead Test](EEPROM_WriteRead_Test/) | Exercise EEPROM access. Check the sketch for writes before running on a board with saved settings. |
+| [GP2 Mixed Mode GPIO Test](GP2_Mixed_Mode_GPIO_Test/) | Exercise a GPIO as both an input and an output. |
+| [GPIO P5 Test](GPIO_P5_Test/) | Exercise the GPIO named in the sketch. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | List addresses that acknowledge on the I²C bus. |
+| [OPTO Out Test](OPTO_Out_Test/) | Exercise the opto-isolated output. |
+| [PWM Test](PWM_Test/) | Drive the configured PWM output and observe its response. |
+| [RED LED Test](RED_LED_Test/) | Exercise the named onboard indicator LED. |
+| [Relay 1 Test](Relay_1_Test/) | Switch the named relay output. Disconnect external loads before running the test. |
+| [Relay 2 Test](Relay_2_Test/) | Switch the named relay output. Disconnect external loads before running the test. |
+| [RGB LED Test](RGB_LED_Test/) | Exercise the addressable RGB LED output. |
+| [TCA6408A Cycle Outputs](TCA6408A_Cycle_Outputs/) | Cycle GPIO expander outputs and observe the expected states. |
+| [TCA6408A Inputs Test](TCA6408A_Inputs_Test/) | Read and report GPIO expander input states. |
+| [TCA6408A Test](TCA6408A_Test/) | Exercise GPIO through the I²C expander. |
+| [TMP102 Test](TMP102_Test/) | Read temperature from the TMP102 sensor. |
+| [User Button Test](User_Button_Test/) | Observe the user-button input and its reported state. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LoRa Module Carrier Test](LoRa_Module_Carrier_Test/) | Generate an RF carrier for bench testing at the configured frequency. |
+| [LoRa Module TX Packet Test](LoRa_Module_TX_Packet_Test/) | Transmit a LoRa test packet and verify it on a compatible receiver. |
+| [LoRa Point to Point Test](LoRa_Point_to_Point_Test/) | Test a direct LoRa link between compatible radios. |
+| [RS-485 EN Toggle Test](RS-485_EN_Toggle_Test/) | Toggle the RS-485 transceiver direction pin for a bench check. |
+| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Receive RS-485 traffic and report incoming data on the serial console. |
+| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Send a test message over RS-485 and check it at a receiving device. |
+| [SPI Info](SPI_Info/) | Print details of the SPI configuration. |
+| [SPI Port Toggle Pins](SPI_Port_Toggle_Pins/) | Toggle SPI pins so their signals can be checked on the bench. |
+| [WiFi Advanced Scan Test](WiFi_Advanced_Scan_Test/) | Run the expanded Wi-Fi scan and report nearby networks. |
+| [WiFi Scan Test](WiFi_Scan_Test/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [MicroSD Test](MicroSD_Test/) | Exercise microSD file operations. Use a test card for write tests. |
+| [OLED Test](OLED_Test/) | Exercise the OLED display and verify the output shown. |
+| [Panel Test](Panel_Test/) | Check the display panel and its controls. |
+| [SD ReadWrite Test](SD_ReadWrite_Test/) | Exercise microSD file operations. Use a test card for write tests. |
 
 ### Files in this folder
 
