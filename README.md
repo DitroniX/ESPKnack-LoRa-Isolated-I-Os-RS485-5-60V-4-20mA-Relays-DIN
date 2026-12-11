@@ -4,20 +4,14 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN?tab=readme-ov-file#updates)
+[**For Latest Project Updates - Click Here**](#updates)
 
 ![ESPKnack IoT Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png)
 
 [ESPKnack YouTube](https://youtu.be/RSdbHdnQI7o)
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki)
+[![ESPKnack setup and documentation](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espknack/)
 [![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
-
-## See ESPKnack on Kickstarter
-
-[![DitroniX Kickstarter](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/KickStarter.png?raw=true)](https://www.kickstarter.com/projects/ditronix/espknack-lora-isolated-io-rs485-5-60v-4-20ma-rtc-din)
-
-
 
 ## Feature Overview
 
@@ -207,41 +201,21 @@ A range of libraries are already available which support the devices on the **ES
 -   TMP102
 -   WS2812
 
-Code support is available in my existing [GitHub](https://github.com/DitroniX)  [code](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/tree/main/Code).
+Browse the [ESPKnack code examples](Code/) and the [firmware development guide](https://ditronix.github.io/projects/espknack/Firmware-Development-Drivers-Framework.html).
 
 This is a worldwide community project and is able to be integrated in so many systems.
 
 ## Updates
-Timeline Guide
-![TimelineGuide](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Guide%20Timeline.png)
 
--   26-05-30 - Boards in Stock, complete with optional Enclosure and Display Panel.
--   26-05-20 - Production Boards Arrived. Being Tested and Kitted.
--   26-05-07 - The boards are about to go through XRay, final QC inspection and wave soldering for PTH parts.  Hopefully, should not be long now, before they are shipped to me for finalising, testing and kitting.
--   26-04-30 - The ESPKnack boards are in SMT production.  They will then be tested, kitted and shipped.  Updates to follow.
--   26-04-11 - Many thanks for all your pledges and support. Awaiting Kickstarter to process the Backers Pledges.
--   26-03-27 - GitHub Wiki Pages Expanded, along with Code Examples.
--   26-03-26 - Kickstarter 100% backed, which is fantatic. Many thanks to all who supported so far. Please keep promoting where possible to gain further community support.
--   26-03-20 - Production board now in.  This includes the E22-900M22S (SX1262), which has FCC and CE.
--   26-03-11 - Launched on Kickstarter.
--   26-03-08 - New Video finally completed.  This presented to Kickstarter, so hopefully they can release the campaign.
--   26-02-18 - All elements of the ESPKnack are together and tested.  Just awaiting Kickstarter Trust & Safety, to sign this off, so I can press the launch button!  Hopefully any day now..  
--   26-01-30 - ESPKnack Proto boards arrived, populated and ready for testing.
--   26-01-14 - The ESPKnack Main and Panel Beta boards should be back from fabrication in about a week.  I will then provide an updated video of this excellent new project, in preparation for launch on Kickstarter.
--   26-01-05 - The Kickstarter ESPKnack project has been formed.  A basic preview video made and uploaded.   A complete video to follow once the beta boards arrive.
--   25-12-24 - Alpha Design, Schematics and Layout Topology
+[Project documentation](https://ditronix.github.io/projects/espknack/) · [Firmware and code examples](Code/) · [Product brochure](https://ditronix.github.io/projects/espknack/brochure/)
 
-## Availability and Timeline.
+## Purchase
 
-**ESPKnack** Launched on [Kickstarter](https://www.kickstarter.com/projects/ditronix/espknack-lora-isolated-io-rs485-5-60v-4-20ma-rtc-din) in March, with planned shipping in May.
-
-## Post Campaign Availability
-
-Buy ESPKnack boards and complete kits directly from DitroniX. The complete kit includes a GR35 DIN enclosure and display panel. Check the eBay store for current listings.
+Buy the [ESPKnack board](https://ditronix.net/products/espknack-esp32-c6-iot-wi-fi-lora-sx1262-galvanically-isolated-interfaces-rs485-rtc) or the [complete kit with GR35 DIN enclosure and display panel](https://ditronix.net/products/espknack-kit-esp32-c6-iot-wi-fi-lora-sx1262-complete-kit) directly from DitroniX.
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
-Any queries or requirements, please [contact me.](https://ditronix.net/contact/)
+Any queries or requirements, please [contact me.](https://ditronix.net/pages/contact)
 
 ## Further information
 
@@ -249,8 +223,8 @@ Any queries or requirements, please [contact me.](https://ditronix.net/contact/)
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Project documentation](https://ditronix.github.io/projects/espknack/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
