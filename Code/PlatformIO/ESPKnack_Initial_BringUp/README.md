@@ -1,5 +1,7 @@
 # ESPKnack PlatformIO SDK bring-up
 
+**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
+
 Use this example to exercise the main ESPKnack board on the bench. It provides a starting point for configuring serial ports, probing the I²C bus, using the GPIO expander and EEPROM, and driving basic outputs.
 
 ## Build and run
