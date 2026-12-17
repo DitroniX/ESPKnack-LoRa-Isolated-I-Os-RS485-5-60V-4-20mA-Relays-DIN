@@ -241,3 +241,17 @@ Tags: 2.4GHz, 24V DC Output, 4-28mA Current Loop, 5-60V DC Input, 868MHz, ADC, A
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+<!-- codex-root-tree -->
+## Firmware and code tree
+
+```text
+Code/
+├── Arduino/
+├── FreeRTOS/
+├── PlatformIO/
+```
+
+See `Code/` for the complete firmware and example sources.
+<!-- /codex-root-tree -->
+
