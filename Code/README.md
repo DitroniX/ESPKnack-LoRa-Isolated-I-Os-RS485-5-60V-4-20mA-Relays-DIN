@@ -13,6 +13,8 @@ Start with board bring-up, then pick the smallest example for the interface you 
 
 | SDK example | What it provides |
 | --- | --- |
+| [Arduino sketches](Arduino/) | Standalone Arduino examples for board bring-up, GPIO, ADC, I²C, storage, radio and RS-485 tests. |
+| [FreeRTOS examples](FreeRTOS/) | FreeRTOS-based LoRa and communications examples. |
 | [PlatformIO initial bring-up](PlatformIO/ESPKnack_Initial_BringUp/) | A complete PlatformIO project for board checks, EEPROM, expander outputs, PWM, LEDs and RS-485 transmission. |
 | [FreeRTOS SX1262 TTN uplink](FreeRTOS/FreeRTOS_Example_SX1262_TTN_Send_Message_DX/) | Event-driven LoRaWAN telemetry using a button, RS-485 activity and a heartbeat timer. |
 
