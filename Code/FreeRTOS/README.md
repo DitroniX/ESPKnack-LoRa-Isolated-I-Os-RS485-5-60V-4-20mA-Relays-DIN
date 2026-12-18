@@ -6,6 +6,8 @@ FreeRTOS examples for the Arduino ESP32 framework for this repository.
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
+### Getting started
+
 ### Communications
 
 | Example or folder | What it provides |
