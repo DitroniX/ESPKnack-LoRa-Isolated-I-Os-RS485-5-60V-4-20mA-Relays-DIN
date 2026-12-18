@@ -1,11 +1,41 @@
 # ESPKnack SDK code examples
 
+## Reference documents
+
+- [ESPKnack project documentation](https://ditronix.github.io/projects/espknack/)
+- [ESPKnack brochure](https://ditronix.github.io/projects/espknack/brochure/)
+
+## Example index
+
 Start with board bring-up, then pick the smallest example for the interface you want to test. Check your board revision and disconnect external loads before running output tests. EEPROM and SD write tests modify stored data.
+
+### Getting started
 
 | SDK example | What it provides |
 | --- | --- |
 | [PlatformIO initial bring-up](PlatformIO/ESPKnack_Initial_BringUp/) | A complete PlatformIO project for board checks, EEPROM, expander outputs, PWM, LEDs and RS-485 transmission. |
 | [FreeRTOS SX1262 TTN uplink](FreeRTOS/FreeRTOS_Example_SX1262_TTN_Send_Message_DX/) | Event-driven LoRaWAN telemetry using a button, RS-485 activity and a heartbeat timer. |
+
+## Firmware tree
+
+```text
+Code/
+├── Arduino/                         Peripheral and interface sketches
+│   ├── ESPKnack_Initial_BringUp/    Board bring-up
+│   ├── ADS1115_ADC_Test/             ADC
+│   ├── DS3231_Test/                  RTC
+│   ├── EEPROM_ReadOnly_Test/         EEPROM read
+│   ├── EEPROM_WriteRead_Test/        EEPROM read/write
+│   ├── I2C_Port_Scanner_Test/        I²C scanner
+│   ├── LoRa_Point_to_point_Test/     LoRa point-to-point
+│   ├── RS_485_Comms_RX_Test/         RS-485 receive
+│   ├── RS_485_Comms_TX_Test/         RS-485 transmit
+│   ├── TMP102_Test/                  Temperature sensor
+│   └── WiFi_Scan_Test/               Wi-Fi scan
+├── FreeRTOS/                         FreeRTOS LoRa examples
+└── PlatformIO/                       PlatformIO projects
+    └── ESPKnack_Initial_BringUp/     Initial board bring-up
+```
 
 ## Arduino sketches
 
