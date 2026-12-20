@@ -2,6 +2,8 @@
 
 ## Reference documents
 
+- [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions)
+
 - [ESPKnack project documentation](https://ditronix.github.io/projects/espknack/)
 - [ESPKnack brochure](https://ditronix.github.io/projects/espknack/brochure/)
 
@@ -136,4 +138,3 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
-

@@ -1,5 +1,17 @@
 # ESPKnack PlatformIO SDK bring-up
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+ESPKnack_Initial_BringUp/
+├── src/
+│   └── main.cpp
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 **PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
 
 Use this example to exercise the main ESPKnack board on the bench. It provides a starting point for configuring serial ports, probing the I²C bus, using the GPIO expander and EEPROM, and driving basic outputs.
@@ -49,3 +61,7 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions)
