@@ -2,7 +2,7 @@
 
 The editable SVG, PNG preview, and single-page A3 landscape PDF are exports of the same reviewed diagram. PDFs reserve 8 mm print margins.
 
-- **ESPKnack, 1.2604.105**: [SVG](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.svg) · [PNG](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.png) · [Printable PDF](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.pdf)
+- **ESPKnack, 1.2604.105**: [SVG](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.svg?v=739868352c262b7d) · [PNG](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.png?v=df6437a2c180a9bd) · [Printable PDF](espknack-Board-Devices-and-Interfaces-1.2604.105-r2.pdf?v=9e612d637f170ae7)
 
 [Diagram Wiki page](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) · [Schematic diagrams](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Schematic-Diagrams)
 
