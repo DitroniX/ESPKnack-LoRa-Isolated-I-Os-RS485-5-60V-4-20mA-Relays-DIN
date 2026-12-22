@@ -57,7 +57,6 @@ Hardware reference files, component documents and design graphics available in t
 - [ESPKnack ESP32-C6 SX1262 SDK 1.2604.105 Schematic](ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.png)
 - [ESPKnack Expansion Interface  Connections](ESPKnack%20Expansion%20Interface%20%20Connections.png)
 - [ESPKnack Features](ESPKnack%20Features.PNG)
-- [ESPKnack Guide Timeline](ESPKnack%20Guide%20Timeline.png)
 - [ESPKnack in DIN Enclosure (Accessories)](ESPKnack%20in%20DIN%20Enclosure%20%28Accessories%29.png)
 - [ESPKnack Jumpers](ESPKnack%20Jumpers.PNG)
 - [ESPKnack Logo](ESPKnack%20Logo.png)
