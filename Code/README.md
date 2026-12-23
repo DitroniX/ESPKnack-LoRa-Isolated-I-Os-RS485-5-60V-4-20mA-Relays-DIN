@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **ESPKnack**. The available
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
+[Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/espknack/Updates) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents

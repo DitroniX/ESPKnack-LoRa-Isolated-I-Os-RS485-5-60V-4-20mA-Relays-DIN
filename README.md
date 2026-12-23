@@ -3,14 +3,13 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
+[Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/espknack/Updates) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
 <!-- /ditronix-guide-links -->
 
 [![ESPKnack LoRa Interface and Controller](Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[**For Latest Project Updates - Click Here**](#updates)
 
 ![ESPKnack IoT Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png)
 
