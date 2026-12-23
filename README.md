@@ -1,10 +1,26 @@
-## ESPKnack, ESP32-C6, LoRa, Isolated I/Os, RS485, 5-60V, 4-20mA, Relays, DIN SDK
+# ESPKnack, ESP32-C6, LoRa, Isolated I/Os, RS485, 5-60V, 4-20mA, Relays, DIN SDK
+
+<!-- ditronix-project-overview -->
+ESPKnack brings together ESP32-C6, LoRa and sensor interfaces for connected monitoring and automation projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/espknack/Updates) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor | ESP32-C6 wireless MCU. |
+| Remote links | LoRa and isolated RS-485 interfaces. |
+| Sensing | 4–20 mA current-loop interface and board temperature sensing. |
+| Control | Isolated PWM/GPIO output and real-time clock. |
+| Power | Wide-input DC power supply; follow the board power guide. |
+<!-- /ditronix-project-at-a-glance -->
 
 [![ESPKnack LoRa Interface and Controller](Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
 
