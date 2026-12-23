@@ -1,5 +1,11 @@
 ## ESPKnack, ESP32-C6, LoRa, Isolated I/Os, RS485, 5-60V, 4-20mA, Relays, DIN SDK
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/espknack/) · [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
+<!-- /ditronix-guide-links -->
+
 [![ESPKnack LoRa Interface and Controller](Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
@@ -10,8 +16,6 @@
 
 [ESPKnack YouTube](https://youtu.be/RSdbHdnQI7o)
 
-[![ESPKnack setup and documentation](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espknack/)
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
 
 ## Feature Overview
 
@@ -254,4 +258,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
